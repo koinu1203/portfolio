@@ -1,5 +1,5 @@
 import { environment } from './../../../environments/environment';
-import { Component, OnInit, AfterViewInit, OnDestroy, ElementRef, Output, EventEmitter } from '@angular/core';
+import { Component, OnInit, AfterViewInit, OnDestroy, ElementRef, Output, EventEmitter, Input } from '@angular/core';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Typed from 'typed.js';
@@ -12,6 +12,7 @@ import Typed from 'typed.js';
 export class ContactComponent implements OnInit, AfterViewInit, OnDestroy {
   iconPath=environment.iconPath;
   currentYear: number = new Date().getFullYear();
+  @Input() contactUi: any;
   @Output() contactLoaded = new EventEmitter<boolean>();
   masterTimeline?: gsap.core.Timeline;
   private typed: Typed | null = null;

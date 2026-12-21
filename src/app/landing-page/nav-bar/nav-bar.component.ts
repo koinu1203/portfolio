@@ -9,6 +9,7 @@ export class NavBarComponent implements OnInit,OnChanges {
   @Input() linksNavBar!:any;
   @Input() selected: string='';
   @Input() open: boolean=false;
+  @Input() navUi: any;
   links: Array<any> = [];
   constructor() {
   }

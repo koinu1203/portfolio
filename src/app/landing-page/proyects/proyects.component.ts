@@ -11,6 +11,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 })
 export class ProyectsComponent implements OnInit, AfterViewInit {
   @Input() projects:any;
+  @Input() projectsUi:any;
   @Output() proyectsLoaded = new EventEmitter<boolean>();
   swiper?: Swiper;
   masterTimeline?: gsap.core.Timeline;

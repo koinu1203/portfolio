@@ -13,6 +13,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 })
 export class SkillsComponent implements OnInit, OnDestroy, AfterViewInit {
   @Input() skills: any = [];
+  @Input() skillsUi: any;
   technologies!: any;
   unsubscribe$: Subject<void>;
   swiper?: Swiper;

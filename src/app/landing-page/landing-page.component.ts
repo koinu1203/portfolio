@@ -17,6 +17,14 @@ export class LandingPageComponent implements OnInit, OnDestroy {
   projects:Array<IProyect> = [];
   idList:Array<any> = [];
   idSelected:string = '';
+  currentLanguage: Languages = Languages.ENGLISH;
+  availableLanguages = [
+    { code: Languages.ENGLISH, label: 'EN' },
+    { code: Languages.SPANISH, label: 'ES' },
+    { code: Languages.GERMAN, label: 'DE' },
+    { code: Languages.JAPANESE, label: 'JP' },
+  ];
+  private readonly languageStorageKey = 'portfolio-language';
   private unsubscribe$: Subject<void> = new Subject();
   constructor(
     private dataService: DataService,
@@ -29,7 +37,11 @@ export class LandingPageComponent implements OnInit, OnDestroy {
 
   ngOnInit(): void {
     this.router.navigate(['']);
-    this.loadConfig();
+    const savedLanguage = localStorage.getItem(this.languageStorageKey) as Languages;
+    this.currentLanguage = Object.values(Languages).includes(savedLanguage)
+      ? savedLanguage
+      : Languages.ENGLISH;
+    this.loadConfig(this.currentLanguage);
     const sections = document.querySelectorAll('section');
 
     window.addEventListener('scroll', () => {
@@ -44,14 +56,22 @@ export class LandingPageComponent implements OnInit, OnDestroy {
 
     });
   }
-  loadConfig() {
+  switchLanguage(language: Languages): void {
+    if (language === this.currentLanguage) return;
+    this.currentLanguage = language;
+    localStorage.setItem(this.languageStorageKey, language);
+    this.loadConfig(language);
+  }
+
+  loadConfig(language: Languages = this.currentLanguage) {
     this.dataService
-      .getConfig(Languages.ENGLISH)
+      .getConfig(language)
       .pipe(
         takeUntil(this.unsubscribe$)
       )
       .subscribe((val:any) => {
         this.DATA = val;
+        this.idList = [];
         IDS.forEach((val)=>{
           try{
             const element = document.getElementById(val);

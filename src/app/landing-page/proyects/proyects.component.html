@@ -3,7 +3,7 @@
 </div> -->
 <div id="proyects-container" class="proyects-container px-2 relative">
   <div class="proyects-title relative right-0 w-fit">
-    <h3 id="proyects-title" class="monoton-regular text-2xl lg:text-5xl p-2 bg-[#9e6857]/10">Some Projects</h3>
+    <h3 id="proyects-title" class="monoton-regular text-2xl lg:text-5xl p-2 bg-[#9e6857]/10">{{ projectsUi?.title || 'Some Projects' }}</h3>
     <div id="proyects-border-1" class="absolute w-full h-[100%] border-t-4 border-[#9e8857] bottom-0"></div>
     <div id="proyects-border-1-2" class="absolute w-full h-[100%] border-l-4 border-r-4 border-[#9e8857] bottom-0"></div>
     <!-- <div class="absolute w-[200px] h-full border-t-4 border-[#9e8857] left-[160px] top-0"></div> -->
@@ -37,7 +37,7 @@
           <div [id]="'proyect-slide-content-' + i" class="slide-content content-end" 
                data-swiper-parallax="-300" 
                data-swiper-parallax-opacity="0">
-            <app-proyect-card [dataProject]="project" [hideImage]="true"></app-proyect-card>
+            <app-proyect-card [dataProject]="project" [hideImage]="true" [projectsUi]="projectsUi"></app-proyect-card>
           </div>
         </div>
       </div>

@@ -11,6 +11,8 @@ export const environment = {
 // Idioms
   english: '/english.config.json',
   spanish: '/spanish.config.json',
+  german: '/german.config.json',
+  japanese: '/japanese.config.json',
 };
 
 /*

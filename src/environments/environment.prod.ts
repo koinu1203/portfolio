@@ -6,4 +6,6 @@ export const environment = {
   iconPath: '/assets/img/icons/',
   english: '/english.config.json',
   spanish: '/spanish.config.json',
+  german: '/german.config.json',
+  japanese: '/japanese.config.json',
 };

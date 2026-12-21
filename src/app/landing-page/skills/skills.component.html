@@ -1,7 +1,7 @@
 <div class="skills-container relative">
   <div id="skills-border-1" class="relative h-[10vh] lg:h-[20vh] border-l-4 border-[#9e8857] left-[-24px]"></div>
   <div class="skills-text relative">
-    <h2 id="skills-title" class="text-[#9e8857] monoton-regular text-2xl ps-3 lg:ps-0 lg:text-5xl lg:text-nowrap">Technologies and knowledge</h2>
+    <h2 id="skills-title" class="text-[#9e8857] monoton-regular text-2xl ps-3 lg:ps-0 lg:text-5xl lg:text-nowrap">{{ skillsUi?.title || 'Technologies and knowledge' }}</h2>
     <div id="skills-border-2" class="skill-title-trace hidden lg:block absolute w-[100%] h-[100%] lg:h-[55%] border-b-4 border-l-4 border-[#9e8857] bottom-[-4px] left-[-4px]"></div>
     <div id="skills-border-3" class="skill-title-trace-two absolute h-[100%] border-l-4 border-[#9e8857] bottom-[20px] left-[-24px]"></div>
     <div id="skills-border-3-1" class="skill-title-trace-two absolute w-[24px] border-b-4 border-[#9e8857] bottom-[20px] left-[-24px]"></div>
@@ -12,7 +12,7 @@
       id="skill-section-0"
       class="skill-section col-span-12"
       [sectionIndex]="0"
-      [title]="'Languages'" 
+      [title]="skillsUi?.sections?.languages || 'Languages'" 
       [skills]="skills.languajes" 
       [technologies]="technologies"
       (sectionLoaded)="onSectionLoaded($event)">
@@ -21,7 +21,7 @@
       id="skill-section-1"
       class="skill-section col-span-12"
       [sectionIndex]="1"
-      [title]="'Frameworks'" 
+      [title]="skillsUi?.sections?.frameworks || 'Frameworks'" 
       [skills]="skills.frameworks" 
       [technologies]="technologies"
       (sectionLoaded)="onSectionLoaded($event)">
@@ -30,7 +30,7 @@
       id="skill-section-2"
       class="skill-section col-span-12"
       [sectionIndex]="2"
-      [title]="'Tools'" 
+      [title]="skillsUi?.sections?.tools || 'Tools'" 
       [skills]="skills.tools" 
       [technologies]="technologies"
       (sectionLoaded)="onSectionLoaded($event)">

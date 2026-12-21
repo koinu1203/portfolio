@@ -9,6 +9,7 @@ import { IProyect } from '../../interfaces';
 export class ProyectCardComponent implements OnInit {
   @Input() dataProject:IProyect;
   @Input() hideImage:boolean = false;
+  @Input() projectsUi:any;
   showContent:boolean=true;
   constructor() {
     this.dataProject={

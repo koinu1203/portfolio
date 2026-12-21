@@ -10,6 +10,7 @@ import Typed from 'typed.js';
 })
 export class AboutComponent implements OnInit, OnDestroy {
   @Input() aboutMessage:any = 'LoreIpsum';
+  @Input() typedTitle:string = 'About Me';
   private typed: Typed | null = null;
   private currentTypedText: string = 'About Me';
   
@@ -150,7 +151,7 @@ export class AboutComponent implements OnInit, OnDestroy {
     const element = document.querySelector('.typed-text');
     if (element) {
       this.typed = new Typed('.typed-text', {
-        strings: ['About Me'],
+        strings: [this.typedTitle || 'About Me'],
         typeSpeed: 100,
         backSpeed: 50,
         loop: false,

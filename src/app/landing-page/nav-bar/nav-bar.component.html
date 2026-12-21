@@ -4,7 +4,7 @@
   <ul class="nav">
     <li>
       <a class="logo nav-item" href="#home" (click)="onLogo()">
-        <img src="/assets/img/LogoPorfolioAlter.svg" alt="DDO logo">
+        <img src="/assets/img/LogoPorfolioAlter.svg" [alt]="navUi?.logoAlt || 'DDO logo'">
       </a>
     </li>
     <li [ngClass]="{'selected': link.key=== selected}"
@@ -18,7 +18,7 @@
       </a>
     </li>
     <li class="d-block d-md-none">
-<button type="button" aria-label="Abrir menú" (click)="toggleMenu()" class="menu-btn">
+<button type="button" [attr.aria-label]="navUi?.menuAriaLabel || 'Open menu'" (click)="toggleMenu()" class="menu-btn">
     &#9776;
   </button>
     </li>

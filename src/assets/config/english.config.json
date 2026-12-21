@@ -8,7 +8,10 @@
     "experience": "Experience",
     "contact": "Contact Me"
   },
-  "about": "Hi, my name is <strong class=\"high-light\">Daniel Ortiz</strong>, and I'm a web developer. I specialize in the main  <strong class=\"high-light\">Front End</strong> development frameworks, such as <span class=\"color-white\">Angular</span> and <span class=\"color-white\">Vue</span>, although I also have basic knowledge of back-end frameworks such as Symphony and Django. I studied <span class=\"color-white\">Computer Systems Engineering</span> at the Universidad Privada del Norte (UPN). I'm self-taught, proactive, and easily adaptable to any project. My hobby is traveling the world and experiencing new cultures.",
+  "about": {
+    "title": "About Me",
+    "message": "My name is Daniel, I'm a developer who likes challenges. As a <strong class=\"text-[#9e8857]\">Systems Engineer</strong> and <strong class=\"text-[#9e8857]\">AI Solutions Developer</strong>, I specialize in building intelligent, fast and scalable applications — from <strong class=\"text-[#9e8857]\">LLM-powered assistants</strong> and <strong class=\"text-[#9e8857]\">MCP servers</strong> to modern web platforms. <br> <br> I've been working with various startups and companies developing applications, integrating AI solutions, performing optimizations, and refactoring projects. My philosophy is <strong class=\"text-[#9e8857]\">Simplicity</strong> and <strong class=\"text-[#9e8857]\">Functionality</strong>. I strive to create scalable and simple applications capable of solving complex problems. <br><br> <strong class=\"text-[#9e8857]\">More</strong> is <strong class=\"text-[#9e8857]\">Less</strong> and <strong class=\"text-[#9e8857]\">Less</strong> is <strong class=\"text-[#9e8857]\">More</strong>..."
+  },
   "skills": {
     "languajes": [
       "html",
@@ -27,12 +30,11 @@
       "django",
       "node",
       "nuxt",
-      "stenciljs"    
+      "stenciljs"
     ],
     "tools": [
       "photoshop",
       "bootstrap",
-      
       "docker",
       "gsap",
       "jest",
@@ -43,6 +45,21 @@
     ]
   },
   "projects": [
+    {
+      "projectName": "Koi Engine",
+      "description": "Spanish topic classifier with continuous learning: add topics and data anytime, train incrementally, evaluate against a golden set, and promote a new version only when it introduces no regressions. A shared BNE encoder with two heads classifies topics and verifies question-answer coherence. Built with PyTorch, Transformers, ONNX Runtime, FastAPI, and MCP; manageable via CLI or MCP and compatible with CUDA, MPS, and CPU.",
+      "previewImg": "koi-engine-3d.png"
+    },
+    {
+      "projectName": "Sumaq MCP",
+      "description": "A Model Context Protocol server for the Sumaq backoffice system. It handles connections and access operations like a specialized Sumaq CLI, purpose-built for seamless communication with LLMs.",
+      "previewImg": "sumaqMcp.png"
+    },
+    {
+      "projectName": "Sumaq Support Chatbot",
+      "description": "A virtual support assistant for the Sumaq system, capable of answering user questions about the platform and their personal data. Tested with the Qwen 2.5:7b LLM.",
+      "previewImg": "supportChatbot.png"
+    },
     {
       "projectName": "E-GO",
       "projectURL": "https://e-go-bff96.web.app/",
@@ -97,7 +114,7 @@
       "companyIcon": "/assets/img/nttdata-logo.jpg",
       "charge": "Front End Development",
       "expDescription": "Great attention to detail and a very good team member.",
-      "expDescriptionArr":[
+      "expDescriptionArr": [
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
@@ -119,7 +136,7 @@
       "companyIcon": "/assets/img/roblex-logo.jpg",
       "charge": "Front End Support",
       "expDescription": "It was a great help in improving the views of our service page, great job!",
-      "expDescriptionArr":[
+      "expDescriptionArr": [
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
@@ -138,7 +155,7 @@
       "companyIcon": "/assets/img/tkambio_icon.jpg",
       "charge": "Front End Development",
       "expDescription": "Daniel was very proactive with the design of our new website",
-      "expDescriptionArr":[
+      "expDescriptionArr": [
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
@@ -155,7 +172,7 @@
     {
       "company": "Bulwark Pest Control",
       "companyIcon": "/assets/img/bulwark_pest_control_logo.jpg",
-      "expDescriptionArr":[
+      "expDescriptionArr": [
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
         "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
@@ -163,7 +180,7 @@
       "charge": "Front End Development",
       "expDescription": "Daniel was a dedicated and hard worker for a very long time and I appreciate the work he did for me!",
       "startTime": "06-2023",
-      "endTime": "12-2025",
+      "endTime": "09-2026",
       "implementedSkills": [
         "vue",
         "linux",
@@ -172,8 +189,111 @@
         "vite",
         "bootstrap"
       ]
+    },
+    {
+      "company": "Cuevatech",
+      "companyIcon": "/assets/img/cuevatech-logo.png",
+      "charge": "Front End Developer",
+      "expDescription": "A developer with great attention to detail and a strong sense of ownership over his work.",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "10-2026",
+      "endTime": "12-2026",
+      "implementedSkills": [
+        "angular",
+        "typescript",
+        "css",
+        "git",
+        "figma"
+      ]
+    },
+    {
+      "company": "Sumaq",
+      "companyIcon": "",
+      "charge": "Full Stack Developer",
+      "expDescription": "Daniel consistently delivers reliable solutions and raises the bar of every project he touches.",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "03-2026",
+      "endTime": "Present",
+      "implementedSkills": [
+        "node",
+        "typescript",
+        "express",
+        "docker",
+        "git",
+        "jest"
+      ]
     }
   ],
+  "ui": {
+    "splash": {
+      "title": "Daniel Ortiz",
+      "subtitle": "AI SOLUTIONS DEVELOPER"
+    },
+    "home": {
+      "greeting": "Hi, I'm",
+      "titleWords": [
+        "Daniel!",
+        "FrontEnd!",
+        "Daniel!",
+        "BackEnd!",
+        "Daniel!",
+        "FullStack!",
+        "Daniel!",
+        "AI Engineer!",
+        "Koinu!"
+      ],
+      "subtitle": "Hi! I'm <strong class=\"text-white\">Daniel Ortiz</strong>. An <strong class=\"text-white\">AI Solutions Developer</strong> with 6 years of experience specializing in building high-performance, scalable web solutions. I focus on delivering efficient software and exceptional user experiences.",
+      "hireMe": "Hire Me",
+      "stats": [
+        {
+          "value": "6",
+          "suffix": "+",
+          "label": "Years of Experience"
+        },
+        {
+          "value": "10",
+          "suffix": "+",
+          "label": "Projects worked on"
+        }
+      ],
+      "scrollDown": "Scroll Down"
+    },
+    "skills": {
+      "title": "Technologies and knowledge",
+      "sections": {
+        "languages": "Languages",
+        "frameworks": "Frameworks",
+        "tools": "Tools"
+      }
+    },
+    "projects": {
+      "title": "Some Projects",
+      "viewWeb": "View Web",
+      "viewCode": "View Code"
+    },
+    "contact": {
+      "sideTextLeft": "Your <span class=\"text-white\">idea</span> doesn't need to be <span class=\"text-white\">perfect</span>",
+      "sideTextRight": "It needs to be <span class=\"text-white\">real</span>",
+      "title": "Contact me",
+      "footer": {
+        "prefix": "Copyright ©",
+        "name": "Daniel Ortiz",
+        "suffix": "All rights reserved."
+      }
+    },
+    "navBar": {
+      "logoAlt": "DDO logo",
+      "menuAriaLabel": "Open menu"
+    }
+  },
   "contact": {
     "github": "https://github.com/koinu1203",
     "linkedin": "https://www.linkedin.com/in/danielortizpary/",

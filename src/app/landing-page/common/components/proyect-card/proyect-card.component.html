@@ -6,10 +6,10 @@
 
   <div class="card-buttons flex flex-wrap gap-2 justify-center lg:justify-end lg:pt-2">
     <a *ngIf="dataProject.projectURL" class="pe-2" [href]="dataProject.projectURL" target="_blank">
-      <button class="px-6 text-xs lg:text-lg text-white/80">View Web</button>
+      <button class="px-6 text-xs lg:text-lg text-white/80">{{ projectsUi?.viewWeb || 'View Web' }}</button>
     </a>
     <a *ngIf="dataProject.githubRepository" [href]="dataProject.githubRepository" target="_blank">
-      <button class="px-6 text-xs lg:text-lg text-white/80">View Code</button>
+      <button class="px-6 text-xs lg:text-lg text-white/80">{{ projectsUi?.viewCode || 'View Code' }}</button>
     </a>
   </div>
 </div>

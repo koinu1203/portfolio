@@ -3,7 +3,11 @@
   <div class="lg:absolute size-[80px]"
        [ngClass]="{'right-[-40px]': imageOnRight, 'left-[-40px]': !imageOnRight, 'top-[10px]':true}">
     <div class="border-[#9e8857] w-fit h-fit border-4 rounded-full shadow-inner shadow-white/50 shadow-md shadow-[#9e8857]/50">
-      <img [src]="experience.companyIcon" class="rounded-full" [alt]="experience.companyIcon">
+      <img *ngIf="experience.companyIcon" [src]="experience.companyIcon" class="rounded-full" [alt]="experience.company">
+      <div *ngIf="!experience.companyIcon"
+           class="rounded-full size-[72px] lg:size-[80px] bg-[#212121] flex items-center justify-center">
+        <span class="monoton-regular text-[#9e8857] text-4xl">{{ experience.company?.charAt(0) }}</span>
+      </div>
     </div>
   </div>
   <div class="py-2 lg:absolute"

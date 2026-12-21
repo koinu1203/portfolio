@@ -1,4 +1,4 @@
-import { Component, OnInit, Output, EventEmitter, AfterViewInit } from '@angular/core';
+import { Component, OnInit, Output, EventEmitter, AfterViewInit, Input } from '@angular/core';
 import { gsap } from 'gsap';
 
 @Component({
@@ -10,24 +10,20 @@ import { gsap } from 'gsap';
 
 export class IntroSplashComponent implements OnInit, AfterViewInit {
   @Output() animationComplete = new EventEmitter<void>();
+  @Input() title:string = 'Daniel Ortiz';
+  @Input() subTitle:string = 'AI SOLUTIONS DEVELOPER';
   
   isVisible = true;
   private tl:any = null;
-  title:string = 'Daniel Ortiz';
-  subTitle:string = 'WEB DEVELOPER';
   columns: number[] = Array.from({ length: 9 }, (_, i) => i);
   
   get titleLetters(): string[] {
-    if(!this.title){
-      return [];
-    }
-    return this.title.split('');
+    const value = this.title || 'Daniel Ortiz';
+    return value.split('');
   }
   get subtitleLetters(): string[] {
-    if(!this.subTitle){
-      return [];
-    }
-    return this.subTitle.split('');
+    const value = this.subTitle || 'AI SOLUTIONS DEVELOPER';
+    return value.split('');
   }
 
   ngOnInit(): void {

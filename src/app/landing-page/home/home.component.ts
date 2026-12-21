@@ -1,4 +1,4 @@
-import { Component, OnInit, AfterViewInit } from '@angular/core';
+import { Component, OnInit, AfterViewInit, Input, OnChanges, SimpleChanges } from '@angular/core';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -7,10 +7,17 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.scss']
 })
-export class HomeComponent implements OnInit, AfterViewInit {
+export class HomeComponent implements OnInit, AfterViewInit, OnChanges {
+
+  @Input() homeConfig: any;
+
+  defaultStats: Array<any> = [
+    { value: '6', suffix: '+', label: 'Years of Experience' },
+    { value: '10', suffix: '+', label: 'Projects worked on' },
+  ];
 
   title:string ='Daniel!';
-  subtitle:string ='<Web Developer/>';
+  subtitle:string ='<AI Solutions Developer/>';
   intervalTimer:number = 250;
   wordSelected:Boolean = true;
   titleRoulete:Array<string> = [
@@ -21,25 +28,25 @@ export class HomeComponent implements OnInit, AfterViewInit {
     'Daniel!',
     'FullStack!',
     'Daniel!',
+    'AI Engineer!',
     'Koinu!',
-  ]; 
+  ];
   
   constructor() { 
     gsap.registerPlugin(ScrollTrigger);
   }
 
+  ngOnChanges(changes: SimpleChanges): void {
+    const words: Array<string> | undefined = changes['homeConfig']?.currentValue?.titleWords;
+    if (words && words.length) {
+      this.titleRoulete = words;
+      this.title = words[0];
+    }
+  }
+
   ngOnInit(): void {
     if(this.isMobile()) {
-      this.titleRoulete = [
-        'Daniel!',
-        'FrontEnd!',
-        'Daniel!',
-        'BackEnd!',
-        'Daniel!',
-        'FullStack!',
-        'Daniel!',
-        'Koinu!',
-      ];
+      this.titleRoulete = [...this.titleRoulete];
     }
     this.cicleTitle();
   }

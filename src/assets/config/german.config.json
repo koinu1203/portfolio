@@ -1,0 +1,304 @@
+{
+  "title": "Ich bin Daniel Ortiz",
+  "subtitle": "Front-End-Entwicklung",
+  "navBar": {
+    "about": "Über mich",
+    "skills": "Kenntnisse",
+    "projects": "Projekte",
+    "experience": "Erfahrung",
+    "contact": "Kontakt"
+  },
+  "about": {
+    "title": "Über mich",
+    "message": "Mein Name ist Daniel, ich bin ein Entwickler, der Herausforderungen liebt. Als <strong class=\"text-[#9e8857]\">Systemingenieur</strong> und <strong class=\"text-[#9e8857]\">KI-Lösungsentwickler</strong> spezialisiere ich mich auf den Bau intelligenter, schneller und skalierbarer Anwendungen – von <strong class=\"text-[#9e8857]\">LLM-gestützten Assistenten</strong> und <strong class=\"text-[#9e8857]\">MCP-Servern</strong> bis hin zu modernen Webplattformen. <br> <br> Ich habe mit verschiedenen Startups und Unternehmen zusammengearbeitet, Anwendungen entwickelt, KI-Lösungen integriert, Optimierungen durchgeführt und Projekte refaktoriert. Meine Philosophie ist <strong>Einfachheit</strong> und <strong class=\"text-[#9e8857]\">Funktionalität</strong>. Ich strebe danach, skalierbare und einfache Anwendungen zu schaffen, die komplexe Probleme lösen können. <br><br> <strong class=\"text-[#9e8857]\">Mehr</strong> ist <strong class=\"text-[#9e8857]\">weniger</strong> und <strong class=\"text-[#9e8857]\">weniger</strong> ist <strong class=\"text-[#9e8857]\">mehr</strong>..."
+  },
+  "skills": {
+    "languajes": [
+      "html",
+      "css",
+      "javascript",
+      "typescript",
+      "sass",
+      "python",
+      "php",
+      "c#"
+    ],
+    "frameworks": [
+      "vue",
+      "angular",
+      "react",
+      "django",
+      "node",
+      "nuxt",
+      "stenciljs"
+    ],
+    "tools": [
+      "photoshop",
+      "bootstrap",
+      "docker",
+      "gsap",
+      "jest",
+      "postman",
+      "swagger",
+      "figma",
+      "ubuntu"
+    ]
+  },
+  "projects": [
+    {
+      "projectName": "Koi Engine",
+      "description": "Spanischer Themenklassifikator mit kontinuierlichem Lernen: Themen und Daten jederzeit hinzufügen, inkrementell trainieren, anhand eines Golden Sets evaluieren und neue Versionen nur ohne Regressionen freigeben. Ein gemeinsamer BNE-Encoder mit zwei Köpfen klassifiziert Themen und prüft die Kohärenz von Frage und Antwort. Mit PyTorch, Transformers, ONNX Runtime, FastAPI und MCP; per CLI oder MCP steuerbar und kompatibel mit CUDA, MPS und CPU.",
+      "previewImg": "koi-engine-3d.png"
+    },
+    {
+      "projectName": "Sumaq MCP",
+      "description": "Ein Model-Context-Protocol-Server für das Sumaq-Backoffice-System. Er verwaltet Verbindungen und Zugriffsoperationen wie ein spezialisiertes Sumaq-CLI, das für die nahtlose Kommunikation mit LLMs entwickelt wurde.",
+      "previewImg": "sumaqMcp.png"
+    },
+    {
+      "projectName": "Sumaq Support Chatbot",
+      "description": "Ein virtueller Support-Assistent für das Sumaq-System, der Nutzerfragen zur Plattform und zu ihren persönlichen Daten beantworten kann. Getestet mit dem LLM Qwen 2.5:7b.",
+      "previewImg": "supportChatbot.png"
+    },
+    {
+      "projectName": "E-GO",
+      "projectURL": "https://e-go-bff96.web.app/",
+      "githubRepository": "https://github.com/E-GOProyect",
+      "description": "E-GO ist eine App zum Erstellen und Lösen von Fragebögen, die WebSocket-Technologie für die gleichzeitige Nutzung durch mehrere Personen in Echtzeit implementiert.",
+      "previewImg": "E-GO.jpg"
+    },
+    {
+      "projectName": "Portal 2 Enviroment",
+      "projectURL": "https://portal2eviromentproyect.web.app/",
+      "githubRepository": "https://github.com/koinu1203/Portal2Enviroment-ProyectCGV-",
+      "description": "Eine Portal-2-Umgebung, modelliert in JavaScript mit der Three.js-Bibliothek",
+      "previewImg": "Portal2Enviroment.jpg"
+    },
+    {
+      "projectName": "Porfolio 2022",
+      "githubRepository": "https://github.com/DanielRamiroOrtizPary/portfolio2022v3",
+      "projectURL": "https://danielortizpary2022v3.web.app/",
+      "description": "Portfolio aus dem Jahr 2022",
+      "previewImg": "porfolio2022v3.png"
+    },
+    {
+      "projectName": "Report Generator Page",
+      "githubRepository": "https://github.com/koinu1203/GenReports-Tkambio-front",
+      "projectURL": "https://koinu1203.github.io/GenReports-Tkambio-front/",
+      "description": "Layout einer responsiven grafischen Oberfläche für das digitale Wechselhaus Tkambio",
+      "previewImg": "GenReports-Tkambio.jpg"
+    },
+    {
+      "projectName": "Poke List",
+      "projectURL": "https://app-pokelist.web.app/#/",
+      "githubRepository": "https://github.com/koinu1203/PokeList",
+      "description": "Poke List ist eine App zur Suche und Visualisierung der verschiedenen Pokémon aus der PokeAPI",
+      "previewImg": "Poke-List.jpg"
+    },
+    {
+      "projectName": "Airline Proyect",
+      "githubRepository": "https://github.com/koinu1203/Airline-Bootcamp-Proyect-01",
+      "description": "Die Planungsabteilung einer bekannten Fluggesellschaft benötigt ein Computerprogramm zur Schätzung des Ticketverkaufs für jeden kommerziellen Flug ihrer Flotte auf bestimmten nationalen Strecken.",
+      "previewImg": "pythonProyect2.png"
+    },
+    {
+      "projectName": "Adopcion Back End",
+      "githubRepository": "https://github.com/koinu1203/backend_App_Adopcion",
+      "description": "Eine kleine API in PHP zur Verarbeitung und Verwaltung von Daten eines Tierheims",
+      "previewImg": "phpCoding.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "company": "NTTDATA",
+      "companyIcon": "/assets/img/nttdata-logo.jpg",
+      "charge": "Front-End-Entwicklung",
+      "expDescription": "Große Liebe zum Detail und ein sehr guter Teamplayer.",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "02-2022",
+      "endTime": "07-2022",
+      "implementedSkills": [
+        "angular",
+        "stenciljs",
+        "css",
+        "graphql",
+        "figma",
+        "invision",
+        "git"
+      ]
+    },
+    {
+      "company": "Roblex",
+      "companyIcon": "/assets/img/roblex-logo.jpg",
+      "charge": "Front-End-Support",
+      "expDescription": "Er war eine große Hilfe bei der Verbesserung der Ansichten unserer Service-Seite, großartige Arbeit!",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "08-2022",
+      "endTime": "12-2022",
+      "implementedSkills": [
+        "angular",
+        "figma",
+        "npm",
+        "git"
+      ]
+    },
+    {
+      "company": "Tkambio",
+      "companyIcon": "/assets/img/tkambio_icon.jpg",
+      "charge": "Front-End-Entwicklung",
+      "expDescription": "Daniel war beim Design unserer neuen Website sehr proaktiv",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "01-2023",
+      "endTime": "06-2023",
+      "implementedSkills": [
+        "vue",
+        "wordpress",
+        "php",
+        "bootstrap"
+      ]
+    },
+    {
+      "company": "Bulwark Pest Control",
+      "companyIcon": "/assets/img/bulwark_pest_control_logo.jpg",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "charge": "Front-End-Entwicklung",
+      "expDescription": "Daniel war lange Zeit ein engagierter und fleißiger Mitarbeiter, und ich schätze die Arbeit, die er für mich geleistet hat!",
+      "startTime": "06-2023",
+      "endTime": "09-2026",
+      "implementedSkills": [
+        "vue",
+        "linux",
+        "javascript",
+        "git",
+        "vite",
+        "bootstrap"
+      ]
+    },
+    {
+      "company": "Cuevatech",
+      "companyIcon": "/assets/img/cuevatech-logo.png",
+      "charge": "Front-End-Entwickler",
+      "expDescription": "Ein Entwickler mit großer Liebe zum Detail und einem ausgeprägten Verantwortungsbewusstsein für seine Arbeit.",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "10-2026",
+      "endTime": "12-2026",
+      "implementedSkills": [
+        "angular",
+        "typescript",
+        "css",
+        "git",
+        "figma"
+      ]
+    },
+    {
+      "company": "Sumaq",
+      "companyIcon": "",
+      "charge": "Full-Stack-Entwickler",
+      "expDescription": "Daniel liefert konsequent zuverlässige Lösungen und hebt jedes Projekt, das er anfasst, auf ein höheres Niveau.",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "03-2026",
+      "endTime": "Heute",
+      "implementedSkills": [
+        "node",
+        "typescript",
+        "express",
+        "docker",
+        "git",
+        "jest"
+      ]
+    }
+  ],
+  "ui": {
+    "splash": {
+      "title": "Daniel Ortiz",
+      "subtitle": "KI-LÖSUNGSENTWICKLER"
+    },
+    "home": {
+      "greeting": "Hi, ich bin",
+      "titleWords": [
+        "Daniel!",
+        "FrontEnd!",
+        "Daniel!",
+        "BackEnd!",
+        "Daniel!",
+        "FullStack!",
+        "Daniel!",
+        "AI Engineer!",
+        "Koinu!"
+      ],
+      "subtitle": "Hi! Ich bin <strong class=\"text-white\">Daniel Ortiz</strong>. Ein <strong class=\"text-white\">KI-Lösungsentwickler</strong> mit 6 Jahren Erfahrung, spezialisiert auf den Bau leistungsstarker, skalierbarer Weblösungen. Mein Fokus liegt auf effizienter Software und außergewöhnlichen Nutzererlebnissen.",
+      "hireMe": "Kontaktieren",
+      "stats": [
+        {
+          "value": "6",
+          "suffix": "+",
+          "label": "Jahre Erfahrung"
+        },
+        {
+          "value": "10",
+          "suffix": "+",
+          "label": "Realisierte Projekte"
+        }
+      ],
+      "scrollDown": "Nach unten scrollen"
+    },
+    "skills": {
+      "title": "Technologien und Kenntnisse",
+      "sections": {
+        "languages": "Sprachen",
+        "frameworks": "Frameworks",
+        "tools": "Tools"
+      }
+    },
+    "projects": {
+      "title": "Einige Projekte",
+      "viewWeb": "Web ansehen",
+      "viewCode": "Code ansehen"
+    },
+    "contact": {
+      "sideTextLeft": "Deine <span class=\"text-white\">Idee</span> muss nicht <span class=\"text-white\">perfekt</span> sein",
+      "sideTextRight": "Sie muss <span class=\"text-white\">echt</span> sein",
+      "title": "Kontakt",
+      "footer": {
+        "prefix": "Copyright ©",
+        "name": "Daniel Ortiz",
+        "suffix": "Alle Rechte vorbehalten."
+      }
+    },
+    "navBar": {
+      "logoAlt": "DDO logo",
+      "menuAriaLabel": "Menü öffnen"
+    }
+  },
+  "contact": {
+    "github": "https://github.com/koinu1203",
+    "linkedin": "https://www.linkedin.com/in/danielortizpary/",
+    "correo": "daniel_ortizpary@hotmail.com",
+    "instagram": "https://www.instagram.com/i.koinu/",
+    "whastapp": "https://api.whatsapp.com/send?phone=51947638171"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "title": "ダニエル・オルティスです",
+  "subtitle": "フロントエンド開発",
+  "navBar": {
+    "about": "私について",
+    "skills": "スキル",
+    "projects": "プロジェクト",
+    "experience": "経歴",
+    "contact": "お問い合わせ"
+  },
+  "about": {
+    "title": "私について",
+    "message": "ダニエルと申します。挑戦を楽しむ開発者です。<strong class=\"text-[#9e8857]\">システムエンジニア</strong>兼<strong class=\"text-[#9e8857]\">AIソリューションデベロッパー</strong>として、<strong class=\"text-[#9e8857]\">LLMを活用したアシスタント</strong>や<strong class=\"text-[#9e8857]\">MCPサーバー</strong>からモダンなWebプラットフォームまで、インテリジェントで高速かつスケーラブルなアプリケーションの構築を専門としています。<br> <br> これまでにさまざまなスタートアップや企業と協力し、アプリケーション開発、AIソリューションの統合、最適化、リファクタリングを行ってきました。私の哲学は<strong class=\"text-[#9e8857]\">シンプルさ</strong>と<strong class=\"text-[#9e8857]\">機能性</strong>です。複雑な問題を解決できる、スケーラブルでシンプルなアプリケーションを作ることを目指しています。<br><br> <strong class=\"text-[#9e8857]\">多</strong>は<strong class=\"text-[#9e8857]\">少</strong>であり、<strong class=\"text-[#9e8857]\">少</strong>は<strong class=\"text-[#9e8857]\">多</strong>である…"
+  },
+  "skills": {
+    "languajes": [
+      "html",
+      "css",
+      "javascript",
+      "typescript",
+      "sass",
+      "python",
+      "php",
+      "c#"
+    ],
+    "frameworks": [
+      "vue",
+      "angular",
+      "react",
+      "django",
+      "node",
+      "nuxt",
+      "stenciljs"
+    ],
+    "tools": [
+      "photoshop",
+      "bootstrap",
+      "docker",
+      "gsap",
+      "jest",
+      "postman",
+      "swagger",
+      "figma",
+      "ubuntu"
+    ]
+  },
+  "projects": [
+    {
+      "projectName": "Koi Engine",
+      "description": "継続学習に対応したスペイン語のトピック分類器。トピックとデータを随時追加し、増分学習とゴールデンセットによる評価を行い、リグレッションがない場合のみ新バージョンを昇格します。共有BNEエンコーダーと2つのヘッドで、トピック分類と質問・回答の一貫性検証を実行。PyTorch、Transformers、ONNX Runtime、FastAPI、MCPを使用し、CLIまたはMCPから操作可能。CUDA、MPS、CPUに対応。",
+      "previewImg": "koi-engine-3d.png"
+    },
+    {
+      "projectName": "Sumaq MCP",
+      "description": "Sumaqバックオフィスシステム向けのModel Context Protocolサーバー。LLMとのシームレスな通信を目的に設計された、特化型Sumaq CLIのように接続とアクセス操作を処理します。",
+      "previewImg": "sumaqMcp.png"
+    },
+    {
+      "projectName": "Sumaq Support Chatbot",
+      "description": "Sumaqシステム向けのバーチャルサポートアシスタント。プラットフォームやユーザーの個人データに関する質問に回答できます。Qwen 2.5:7b LLMでテスト済み。",
+      "previewImg": "supportChatbot.png"
+    },
+    {
+      "projectName": "E-GO",
+      "projectURL": "https://e-go-bff96.web.app/",
+      "githubRepository": "https://github.com/E-GOProyect",
+      "description": "E-GOはアンケートの作成と回答ができるアプリで、WebSocket技術により複数人がリアルタイムで同時に利用できます。",
+      "previewImg": "E-GO.jpg"
+    },
+    {
+      "projectName": "Portal 2 Enviroment",
+      "projectURL": "https://portal2eviromentproyect.web.app/",
+      "githubRepository": "https://github.com/koinu1203/Portal2Enviroment-ProyectCGV-",
+      "description": "Three.jsライブラリを使いJavaScriptでモデリングしたPortal 2の環境",
+      "previewImg": "Portal2Enviroment.jpg"
+    },
+    {
+      "projectName": "Porfolio 2022",
+      "githubRepository": "https://github.com/DanielRamiroOrtizPary/portfolio2022v3",
+      "projectURL": "https://danielortizpary2022v3.web.app/",
+      "description": "2022年版ポートフォリオ",
+      "previewImg": "porfolio2022v3.png"
+    },
+    {
+      "projectName": "Report Generator Page",
+      "githubRepository": "https://github.com/koinu1203/GenReports-Tkambio-front",
+      "projectURL": "https://koinu1203.github.io/GenReports-Tkambio-front/",
+      "description": "デジタル両替所Tkambio向けのレスポンシブなグラフィカルインターフェースのレイアウト",
+      "previewImg": "GenReports-Tkambio.jpg"
+    },
+    {
+      "projectName": "Poke List",
+      "projectURL": "https://app-pokelist.web.app/#/",
+      "githubRepository": "https://github.com/koinu1203/PokeList",
+      "description": "PokeAPIに登録されているさまざまなポケモンを検索・表示するためのアプリ",
+      "previewImg": "Poke-List.jpg"
+    },
+    {
+      "projectName": "Airline Proyect",
+      "githubRepository": "https://github.com/koinu1203/Airline-Bootcamp-Proyect-01",
+      "description": "某大手航空会社の企画部門から、特定の国内路線における自社機材の各商用フライトのチケット販売数を推定するコンピュータープログラムの開発が依頼されました。",
+      "previewImg": "pythonProyect2.png"
+    },
+    {
+      "projectName": "Adopcion Back End",
+      "githubRepository": "https://github.com/koinu1203/backend_App_Adopcion",
+      "description": "動物保護施設のデータを利用・管理するためにPHPで作成した小さなAPI",
+      "previewImg": "phpCoding.jpg"
+    }
+  ],
+  "experience": [
+    {
+      "company": "NTTDATA",
+      "companyIcon": "/assets/img/nttdata-logo.jpg",
+      "charge": "フロントエンド開発",
+      "expDescription": "細部への配慮が素晴らしく、とても良いチームメンバーです。",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "02-2022",
+      "endTime": "07-2022",
+      "implementedSkills": [
+        "angular",
+        "stenciljs",
+        "css",
+        "graphql",
+        "figma",
+        "invision",
+        "git"
+      ]
+    },
+    {
+      "company": "Roblex",
+      "companyIcon": "/assets/img/roblex-logo.jpg",
+      "charge": "フロントエンドサポート",
+      "expDescription": "サービスページの改善に大きく貢献してくれました。素晴らしい仕事でした！",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "08-2022",
+      "endTime": "12-2022",
+      "implementedSkills": [
+        "angular",
+        "figma",
+        "npm",
+        "git"
+      ]
+    },
+    {
+      "company": "Tkambio",
+      "companyIcon": "/assets/img/tkambio_icon.jpg",
+      "charge": "フロントエンド開発",
+      "expDescription": "ダニエルは新しいウェブサイトのデザインにとても積極的でした",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "01-2023",
+      "endTime": "06-2023",
+      "implementedSkills": [
+        "vue",
+        "wordpress",
+        "php",
+        "bootstrap"
+      ]
+    },
+    {
+      "company": "Bulwark Pest Control",
+      "companyIcon": "/assets/img/bulwark_pest_control_logo.jpg",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "charge": "フロントエンド開発",
+      "expDescription": "ダニエルは長い間、献身的で勤勉なワーカーでした。彼がしてくれた仕事に感謝しています！",
+      "startTime": "06-2023",
+      "endTime": "09-2026",
+      "implementedSkills": [
+        "vue",
+        "linux",
+        "javascript",
+        "git",
+        "vite",
+        "bootstrap"
+      ]
+    },
+    {
+      "company": "Cuevatech",
+      "companyIcon": "/assets/img/cuevatech-logo.png",
+      "charge": "フロントエンドエンジニア",
+      "expDescription": "細部への高い注意力と、自分の仕事に対する強い責任感を持つ開発者です。",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "10-2026",
+      "endTime": "12-2026",
+      "implementedSkills": [
+        "angular",
+        "typescript",
+        "css",
+        "git",
+        "figma"
+      ]
+    },
+    {
+      "company": "Sumaq",
+      "companyIcon": "",
+      "charge": "フルスタックエンジニア",
+      "expDescription": "ダニエルは一貫して信頼性の高いソリューションを提供し、関わるすべてのプロジェクトの水準を引き上げてくれます。",
+      "expDescriptionArr": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis",
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam posuere nisi turpis"
+      ],
+      "startTime": "03-2026",
+      "endTime": "現在",
+      "implementedSkills": [
+        "node",
+        "typescript",
+        "express",
+        "docker",
+        "git",
+        "jest"
+      ]
+    }
+  ],
+  "ui": {
+    "splash": {
+      "title": "Daniel Ortiz",
+      "subtitle": "AIソリューションデベロッパー"
+    },
+    "home": {
+      "greeting": "はじめまして、",
+      "titleWords": [
+        "Daniel!",
+        "FrontEnd!",
+        "Daniel!",
+        "BackEnd!",
+        "Daniel!",
+        "FullStack!",
+        "Daniel!",
+        "AI Engineer!",
+        "Koinu!"
+      ],
+      "subtitle": "はじめまして、<strong class=\"text-white\">ダニエル・オルティス</strong>です。高性能でスケーラブルなWebソリューションの構築を専門とする、経験6年の<strong class=\"text-white\">AIソリューションデベロッパー</strong>です。効率的なソフトウェアと優れたユーザーエクスペリエンスの提供を心がけています。",
+      "hireMe": "採用する",
+      "stats": [
+        {
+          "value": "6",
+          "suffix": "+",
+          "label": "年の経験"
+        },
+        {
+          "value": "10",
+          "suffix": "+",
+          "label": "参加プロジェクト数"
+        }
+      ],
+      "scrollDown": "スクロール"
+    },
+    "skills": {
+      "title": "技術と知識",
+      "sections": {
+        "languages": "言語",
+        "frameworks": "フレームワーク",
+        "tools": "ツール"
+      }
+    },
+    "projects": {
+      "title": "プロジェクト一覧",
+      "viewWeb": "サイトを見る",
+      "viewCode": "コードを見る"
+    },
+    "contact": {
+      "sideTextLeft": "あなたの<span class=\"text-white\">アイデア</span>は<span class=\"text-white\">完璧</span>である必要はない",
+      "sideTextRight": "必要なのは<span class=\"text-white\">本物</span>であること",
+      "title": "お問い合わせ",
+      "footer": {
+        "prefix": "Copyright ©",
+        "name": "Daniel Ortiz",
+        "suffix": "無断転載を禁じます。"
+      }
+    },
+    "navBar": {
+      "logoAlt": "DDO logo",
+      "menuAriaLabel": "メニューを開く"
+    }
+  },
+  "contact": {
+    "github": "https://github.com/koinu1203",
+    "linkedin": "https://www.linkedin.com/in/danielortizpary/",
+    "correo": "daniel_ortizpary@hotmail.com",
+    "instagram": "https://www.instagram.com/i.koinu/",
+    "whastapp": "https://api.whatsapp.com/send?phone=51947638171"
+  }
+}

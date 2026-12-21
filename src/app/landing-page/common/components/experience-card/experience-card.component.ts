@@ -17,6 +17,7 @@ export class ExperienceCardComponent implements OnInit {
 
   formatDate(dateString: string): string {
     if (!dateString) return '';
+    if (!dateString.includes('-')) return dateString;
     
     const months = [
       'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',

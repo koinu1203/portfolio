@@ -1,22 +1,32 @@
-<app-intro-splash></app-intro-splash>
+<app-intro-splash [title]="DATA?.ui?.splash?.title" [subTitle]="DATA?.ui?.splash?.subtitle"></app-intro-splash>
+<div class="language-selector absolute top-4 right-4 z-50 flex gap-1 bg-black/60 border-2 border-[#9e8857]/60 rounded-full p-1 backdrop-blur-sm">
+  <button *ngFor="let lang of availableLanguages"
+          type="button"
+          (click)="switchLanguage(lang.code)"
+          [ngClass]="{'px-3 py-1 rounded-full text-xs lg:text-sm inter-500 transition-colors': true,
+                      'bg-[#9e8857] text-[#212121]': currentLanguage === lang.code,
+                      'text-white/70 hover:text-white': currentLanguage !== lang.code}">
+    {{ lang.label }}
+  </button>
+</div>
 <div class="container lg:max-w-[1024px] xl:max-w-[1280px] 2xl:max-w-[1536px] 3xl:max-w-[1792px] m-auto">
   <section id="home">
-    <app-home></app-home>
+    <app-home [homeConfig]="DATA?.ui?.home"></app-home>
   </section>
   <section id="about" class="about">
-    <app-about [aboutMessage]="DATA?.about"></app-about>
+    <app-about [aboutMessage]="DATA?.about?.message" [typedTitle]="DATA?.about?.title"></app-about>
   </section>
   <section id="skills">
-    <app-skills [skills]="skills"></app-skills>
+    <app-skills [skills]="skills" [skillsUi]="DATA?.ui?.skills"></app-skills>
   </section>
   <section id="projects">
-    <app-proyects [projects]="projects"></app-proyects>
+    <app-proyects [projects]="projects" [projectsUi]="DATA?.ui?.projects"></app-proyects>
   </section>
   <section id="experience">
     <app-experiences [experiences]="DATA?.experience"></app-experiences>
   </section>
   <section id="contact">
-    <app-contact></app-contact>
+    <app-contact [contactUi]="DATA?.ui?.contact"></app-contact>
   </section>
   <app-particles-overlay></app-particles-overlay>
 </div>

@@ -2,11 +2,13 @@
      <div class="">
           <div id="contact-vertical-line" class="absolute h-[90%] lg:h-full w-[0px] border-r-4 border-[#9e8857] left-1/2 -translate-x-1/2 z-10"></div>
           <p id="contact-text-left" class="absolute z-10 top-[60vh] left-[calc(43vw+2rem)] text-white/70 text-xl font-light tracking-widest" 
-             style="writing-mode: vertical-rl; text-orientation: mixed;">
+             style="writing-mode: vertical-rl; text-orientation: mixed;"
+             [innerHTML]="contactUi?.sideTextLeft">
                Your <span class="text-white">idea</span> doesn't need to be <span class="text-white">perfect</span>
           </p>
           <p id="contact-text-right" class="absolute z-10 top-[100vh] right-[calc(43vw+2rem)] text-white/70 text-xl font-light tracking-widest" 
-             style="writing-mode: vertical-lr; text-orientation: mixed;">
+             style="writing-mode: vertical-lr; text-orientation: mixed;"
+             [innerHTML]="contactUi?.sideTextRight">
                It needs to be <span class="text-white">real</span>
           </p>
      </div>
@@ -15,7 +17,7 @@
      </div>
      <div class="py-2 lg:py-5 content-center relative w-svw h-fit left-1/2 -translate-x-1/2 bottom-0 z-10 bg-black flex flex-col justify-start items-center">
           <h2 id="contact-title" class="monoton-regular text-[#9e8857] text-3xl lg:text-5xl py-1 lg:py-5 min-w-[280px] lg:min-w-[400px] text-center">
-               Contact me
+               {{ contactUi?.title || 'Contact me' }}
           </h2>
           <div class="">
                <a href="https://github.com/koinu1203" target="_blank" class="contact-link-list-element">
@@ -50,7 +52,7 @@
                <span id="contact-footer-text" class="contact-footer text-white/70 text-xs lg:text-md">
                     <!-- <a href="https://github.com/koinu1203/portfolio" target="_blank" class="">Portfolio</a>
                      created by   -->
-                     Copyright © {{ currentYear }} <span class="monoton-regular text-[#9e8857]">Daniel Ortiz</span>. All rights reserved.
+                     {{ contactUi?.footer?.prefix || 'Copyright ©' }} {{ currentYear }} <span class="monoton-regular text-[#9e8857]">{{ contactUi?.footer?.name || 'Daniel Ortiz' }}</span>. {{ contactUi?.footer?.suffix || 'All rights reserved.' }}
                </span>
                <div id="contact-footer-border-2" class="absolute h-[55%] w-[75%] border-b-4 border-r-4 border-[#9e8857] bottom-0 right-0"></div>
           </div>
