@@ -47,7 +47,7 @@
   "projects": [
     {
       "projectName": "Koi Engine",
-      "description": "Spanish topic classifier with continuous learning: add topics and data anytime, train incrementally, evaluate against a golden set, and promote a new version only when it introduces no regressions. A shared BNE encoder with two heads classifies topics and verifies question-answer coherence. Built with PyTorch, Transformers, ONNX Runtime, FastAPI, and MCP; manageable via CLI or MCP and compatible with CUDA, MPS, and CPU.",
+      "description": "Spanish topic classifier with continuous learning and automatic validation to prevent regressions. Manageable via CLI or MCP.",
       "previewImg": "koi-engine-3d.png"
     },
     {

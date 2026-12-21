@@ -47,7 +47,7 @@
   "projects": [
     {
       "projectName": "Koi Engine",
-      "description": "継続学習に対応したスペイン語のトピック分類器。トピックとデータを随時追加し、増分学習とゴールデンセットによる評価を行い、リグレッションがない場合のみ新バージョンを昇格します。共有BNEエンコーダーと2つのヘッドで、トピック分類と質問・回答の一貫性検証を実行。PyTorch、Transformers、ONNX Runtime、FastAPI、MCPを使用し、CLIまたはMCPから操作可能。CUDA、MPS、CPUに対応。",
+      "description": "継続学習と自動検証によりリグレッションを防ぐ、スペイン語のトピック分類器。CLIまたはMCPから操作可能。",
       "previewImg": "koi-engine-3d.png"
     },
     {

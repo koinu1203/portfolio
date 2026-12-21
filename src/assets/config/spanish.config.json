@@ -47,7 +47,7 @@
   "projects": [
     {
       "projectName": "Koi Engine",
-      "description": "Clasificador de temas en español con aprendizaje continuo: permite agregar temas y datos, entrenar incrementalmente, evaluar contra un golden set y promover una versión solo si no introduce regresiones. Un encoder BNE compartido con dos cabezas clasifica temas y verifica la coherencia pregunta-respuesta. Con PyTorch, Transformers, ONNX Runtime, FastAPI y MCP; gestionable por CLI o MCP y compatible con CUDA, MPS y CPU.",
+      "description": "Clasificador de temas en español con aprendizaje continuo y validación automática para evitar regresiones. Gestionable por CLI o MCP.",
       "previewImg": "koi-engine-3d.png"
     },
     {

@@ -47,7 +47,7 @@
   "projects": [
     {
       "projectName": "Koi Engine",
-      "description": "Spanischer Themenklassifikator mit kontinuierlichem Lernen: Themen und Daten jederzeit hinzufügen, inkrementell trainieren, anhand eines Golden Sets evaluieren und neue Versionen nur ohne Regressionen freigeben. Ein gemeinsamer BNE-Encoder mit zwei Köpfen klassifiziert Themen und prüft die Kohärenz von Frage und Antwort. Mit PyTorch, Transformers, ONNX Runtime, FastAPI und MCP; per CLI oder MCP steuerbar und kompatibel mit CUDA, MPS und CPU.",
+      "description": "Spanischer Themenklassifikator mit kontinuierlichem Lernen und automatischer Validierung zur Vermeidung von Regressionen. Per CLI oder MCP steuerbar.",
       "previewImg": "koi-engine-3d.png"
     },
     {
